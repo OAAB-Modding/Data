@@ -1,4 +1,6 @@
 # Changelog
+## Version 2.7.7
+- Fixed c_shirt_com02 skinning and geometry (again)
 ## Version 2.7.6
 - Replaced painting textures
 - Named paintings

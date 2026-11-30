@@ -1,5 +1,5 @@
 # OAAB-Data
-## Version 2.7.6
+## Version 2.7.7
 
 ### Nexus Download Instructions
 **Manual Installation**
